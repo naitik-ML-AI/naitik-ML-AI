@@ -12,132 +12,75 @@
 
 ---
 
-<h2 align="center">🌍 OPEN SOURCE UNIVERSE</h2>
 
-<p align="center">
-  <samp>BUILDING IN PUBLIC • CONTRIBUTING TO THE ECOSYSTEM</samp>
-</p>
+<h2 align="center">🌐 Open Source Contributions</h2>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/OPEN_SOURCE-00C853?style=for-the-badge&logo=github&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CODE-REVIEWS-161B22?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/COMMUNITY-DRIVEN-161B22?style=for-the-badge"/>
-</p>
-
-<p align="center">
-  <i>Exploring, learning and contributing to projects across the open-source ecosystem.</i>
-</p>
-
-<table width="100%">
+<table align="center">
 <tr>
-<td align="center" width="33%" bgcolor="#101D19">
+<td align="center">
 <a href="https://github.com/career-ops-hq">
-<img src="https://github.com/career-ops-hq.png" width="65"/><br/>
-<strong>CAREER OPS HQ</strong><br/>
-<sub>@career-ops-hq</sub>
-</a><br/><br/>
-<a href="https://github.com/pulls?q=is%3Apr+author%3Anaitik-ML-AI+org%3Acareer-ops-hq">
-<img src="https://img.shields.io/badge/VIEW%20PRs-00C853?style=flat-square"/>
+<img src="https://github.com/career-ops-hq.png" width="55"/><br/>
+<b>Career Ops HQ</b>
 </a>
 </td>
-<td align="center" width="33%" bgcolor="#101D19">
+<td align="center">
 <a href="https://github.com/facebook">
-<img src="https://github.com/facebook.png" width="65"/><br/>
-<strong>META</strong><br/>
-<sub>@meta</sub>
-</a><br/><br/>
-<a href="https://github.com/pulls?q=is%3Apr+author%3Anaitik-ML-AI+org%3Afacebook">
-<img src="https://img.shields.io/badge/VIEW%20PRs-00C853?style=flat-square"/>
+<img src="https://github.com/facebook.png" width="55"/><br/>
+<b>Meta</b>
 </a>
 </td>
-<td align="center" width="33%" bgcolor="#101D19">
+<td align="center">
 <a href="https://github.com/cloudflare">
-<img src="https://github.com/cloudflare.png" width="65"/><br/>
-<strong>CLOUDFLARE</strong><br/>
-<sub>@cloudflare</sub>
-</a><br/><br/>
-<a href="https://github.com/pulls?q=is%3Apr+author%3Anaitik-ML-AI+org%3Acloudflare">
-<img src="https://img.shields.io/badge/VIEW%20PRs-00C853?style=flat-square"/>
+<img src="https://github.com/cloudflare.png" width="55"/><br/>
+<b>Cloudflare</b>
 </a>
 </td>
-</tr>
-<tr>
-<td align="center" bgcolor="#101D19">
+<td align="center">
 <a href="https://github.com/Netflix">
-<img src="https://github.com/Netflix.png" width="65"/><br/>
-<strong>NETFLIX</strong><br/>
-<sub>@Netflix</sub>
-</a><br/><br/>
-<a href="https://github.com/pulls?q=is%3Apr+author%3Anaitik-ML-AI+org%3ANetflix">
-<img src="https://img.shields.io/badge/VIEW%20PRs-00C853?style=flat-square"/>
+<img src="https://github.com/Netflix.png" width="55"/><br/>
+<b>Netflix</b>
 </a>
 </td>
-<td align="center" bgcolor="#101D19">
+<td align="center">
 <a href="https://github.com/teslamotors">
-<img src="https://github.com/teslamotors.png" width="65"/><br/>
-<strong>TESLA</strong><br/>
-<sub>@teslamotors</sub>
-</a><br/><br/>
-<a href="https://github.com/pulls?q=is%3Apr+author%3Anaitik-ML-AI+org%3Ateslamotors">
-<img src="https://img.shields.io/badge/VIEW%20PRs-00C853?style=flat-square"/>
-</a>
-</td>
-<td align="center" bgcolor="#101D19">
-<a href="https://github.com/apple">
-<img src="https://github.com/apple.png" width="65"/><br/>
-<strong>APPLE</strong><br/>
-<sub>@apple</sub>
-</a><br/><br/>
-<a href="https://github.com/pulls?q=is%3Apr+author%3Anaitik-ML-AI+org%3Aapple">
-<img src="https://img.shields.io/badge/VIEW%20PRs-00C853?style=flat-square"/>
+<img src="https://github.com/teslamotors.png" width="55"/><br/>
+<b>Tesla</b>
 </a>
 </td>
 </tr>
 <tr>
-<td align="center" bgcolor="#101D19">
+<td align="center">
+<a href="https://github.com/apple">
+<img src="https://github.com/apple.png" width="55"/><br/>
+<b>Apple</b>
+</a>
+</td>
+<td align="center">
 <a href="https://github.com/anthropics">
-<img src="https://github.com/anthropics.png" width="65"/><br/>
-<strong>ANTHROPIC</strong><br/>
-<sub>@anthropics</sub>
-</a><br/><br/>
-<a href="https://github.com/pulls?q=is%3Apr+author%3Anaitik-ML-AI+org%3Aanthropics">
-<img src="https://img.shields.io/badge/VIEW%20PRs-00C853?style=flat-square"/>
+<img src="https://github.com/anthropics.png" width="55"/><br/>
+<b>Anthropic</b>
 </a>
 </td>
-<td align="center" bgcolor="#101D19">
+<td align="center">
 <a href="https://github.com/NVIDIA">
-<img src="https://github.com/NVIDIA.png" width="65"/><br/>
-<strong>NVIDIA</strong><br/>
-<sub>@NVIDIA</sub>
-</a><br/><br/>
-<a href="https://github.com/pulls?q=is%3Apr+author%3Anaitik-ML-AI+org%3ANVIDIA">
-<img src="https://img.shields.io/badge/VIEW%20PRs-00C853?style=flat-square"/>
+<img src="https://github.com/NVIDIA.png" width="55"/><br/>
+<b>NVIDIA</b>
 </a>
 </td>
-<td align="center" bgcolor="#101D19">
-<a href="https://github.com/naitik-ML-AI">
-<img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" width="65"/><br/>
-<strong>MORE PROJECTS</strong><br/>
-<sub>@naitik-ML-AI</sub>
-</a><br/><br/>
-<a href="https://github.com/naitik-ML-AI?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE-00C853?style=flat-square"/>
+<td align="center">
+<a href="https://github.com/microsoft">
+<img src="https://github.com/microsoft.png" width="55"/><br/>
+<b>Microsoft</b>
+</a>
+</td>
+<td align="center">
+<a href="https://github.com/Netflix/metaflow">
+<img src="https://github.com/Netflix.png" width="55"/><br/>
+<b>Metaflow</b>
 </a>
 </td>
 </tr>
 </table>
-
-<p align="center">
-  <br/>
-  <b>ONE CONTRIBUTION AT A TIME. 🚀</b><br/>
-  <sub>Learning from the community • Building with the community</sub>
-</p>
-
-<p align="center">
-  <a href="https://github.com/pulls?q=is%3Apr+author%3Anaitik-ML-AI">
-    <img src="https://img.shields.io/badge/ALL%20MY%20PULL%20REQUESTS-View%20on%20GitHub-238636?style=for-the-badge&logo=github"/>
-  </a>
-</p>
 
 
 ## 📊 GitHub Stats & Trophies
