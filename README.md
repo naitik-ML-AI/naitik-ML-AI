@@ -83,24 +83,59 @@
 </table>
 
 
-## 📊 GitHub Stats & Trophies
+<div align="center">
 
-<p align="center">
-<img src="https://streak-stats.demolab.com/?user=naitik-ML-AI&theme=github-dark-blue&hide_border=true"/>
-</p>
+<table width="700">
+<tr>
+<td bgcolor="#0d1117" align="center">
 
-<p align="center">
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=naitik-ML-AI&show_icons=true&theme=github_dark&hide_border=true"/>
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=naitik-ML-AI&layout=compact&theme=github_dark&hide_border=true"/>
-</p>
+<br>
 
-<p align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=naitik-ML-AI&theme=darkhub&no-frame=true&no-bg=true&margin-w=6"/>
-</p>
+<img src="https://img.shields.io/badge/DEVELOPER%20IDENTITY-ACCESS%20GRANTED-00D9FF?style=for-the-badge&labelColor=111827" />
 
-<p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=naitik-ML-AI&bg_color=0d1117&color=58a6ff&line=2ea043&point=ffffff&area=true&hide_border=true" width="100%"/>
-</p>
+<br><br>
+
+# NAITIK SHARMA
+
+### AI · MACHINE LEARNING · CLOUD ENGINEERING
+
+`GITHUB: naitik-ML-AI`
+
+<br>
+
+<img src="https://img.shields.io/badge/STATUS-BUILDING-00D9FF?style=flat-square" />
+<img src="https://img.shields.io/badge/FOCUS-AI%20%2F%20MLOps-8B5CF6?style=flat-square" />
+
+<br><br>
+
+| SPECIALIZATION | TECHNOLOGIES |
+|:---:|:---:|
+| AI / ML | Python · TensorFlow · Scikit-learn |
+| Cloud | AWS · OCI |
+| Development | Java · FastAPI · React |
+| Infrastructure | Docker · Kubernetes |
+
+<br>
+
+**ACTIVE OPERATIONS**
+
+`KubeMedic` · `CausalScale` · `AI CI/CD Predictor`
+
+<br>
+
+<a href="https://github.com/naitik-ML-AI">
+<img src="https://img.shields.io/badge/OPEN%20GITHUB%20PROFILE-161B22?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<br><br>
+
+<sub>IDENTITY VERIFIED · ALWAYS BUILDING SOMETHING</sub>
+
+</td>
+</tr>
+</table>
+
+</div>
 
 ---
 
