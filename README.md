@@ -1,57 +1,58 @@
-<h1 align="center">NAITIK SHARMA</h1>
-<p align="center"><b>AI/ML Developer · Bangalore 🇮🇳</b><br>Building LanguAssist right now.</p>
+![Naitik Sharma's pixel studio](https://www.gitskins.com/api/section/pixel-room?username=naitik-ml-ai&mode=dark&v=2026-11-11)
 
-```
-⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛
-⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛
-⬛⬛🟫🟫🟫🟫🟫🟫🟫🟫⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛
-⬛⬛🟫🟦🟦🟦🟦🟨🟦🟫⬛⬛⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬛⬛🟥⬛🟧⬛🟩⬛⬛⬛
-⬛⬛🟫🟦🟦🟦🟦🟨🟦🟫⬛⬛⬜⬛🟩🟩🟩🟩🟩🟩🟩🟩⬛⬜⬛⬛🟥🟦🟧🟪🟩🟨⬛⬛
-⬛⬛🟫🟦⬜⬜🟦🟦🟦🟫⬛⬛⬜⬛🟩🟩🟩🟩🟩⬛⬛⬛⬛⬜⬛⬛🟫🟫🟫🟫🟫🟫🟫⬛
-⬛⬛🟫🟦⬜🟦🟦🟦🟦🟫⬛⬛⬜⬛🟩🟩🟩🟩🟩🟩🟩⬛⬛⬜⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛
-⬛⬛🟫🟦🟦🟦🟦🟦🟦🟫⬛⬛⬜⬛🟩🟩🟩🟩⬛⬛⬛⬛⬛⬜⬛⬛⬛🟦🟧🟩⬛⬛⬛⬛
-⬛⬛🟫🟫🟫🟫🟫🟫🟫🟫🟨⬛⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬛⬛🟫🟫🟫🟫🟫🟫🟫⬛
-⬛⬛⬛🟩⬛🟩⬛⬛⬛⬛🟨⬛⬛⬛⬛⬛⬛⬜⬜⬛⬛⬛⬛⬛⬛⬛⬜⬜⬛⬛⬛⬛⬛⬛
-⬛⬛⬛🟩🟩🟩⬛⬛⬛⬛🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫⬛⬛
-⬛⬛⬛🟫🟫🟫⬛⬛⬛⬛⬛🟫⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛🟧⬛⬛⬛⬛⬛🟫⬛⬛⬛
-⬛⬛⬛🟫🟫🟫⬛⬛⬛⬛⬛🟫⬛⬛⬛⬛⬛⬛⬛🟧🟧🟧🟧🟧🟧⬛⬛⬛⬛⬛🟫⬛⬛⬛
-🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫
-🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫
-```
+The window shows the weather in Bangalore right now. The monitor scrolls my latest commits; the shelf holds a book for each language I write.
 
-<p align="center"><sub>The monitor scrolls my latest commits; the shelf holds a book for each language I write.</sub></p>
+[GitHub](https://github.com/naitik-ml-ai)
 
+![About Naitik Sharma](https://www.gitskins.com/api/section/studio-about?username=naitik-ml-ai&mode=dark&v=2026-11-11) ![Commits, pull requests, stars and best streak](https://www.gitskins.com/api/section/pixel-hud?username=naitik-ml-ai&mode=dark&v=2026-11-11) ![Projects](https://www.gitskins.com/api/section/pixel-header?username=naitik-ml-ai&title=%3E+Projects&mode=dark&v=2026-11-11)
+
+[![ci-cd-predictor](https://www.gitskins.com/api/section/pixel-card?username=naitik-ml-ai&i=0&r=ci-cd-predictor&mode=dark&v=2026-11-11)](https://github.com/naitik-ml-ai/ci-cd-predictor) [![priv](https://www.gitskins.com/api/section/pixel-card?username=naitik-ml-ai&i=1&r=priv&mode=dark&v=2026-11-11)](https://github.com/naitik-ml-ai/priv) [![Applications-of-AI-for-Predictive-Maintenance](https://www.gitskins.com/api/section/pixel-card?username=naitik-ml-ai&i=2&r=Applications-of-AI-for-Predictive-Maintenance&mode=dark&v=2026-11-11)](https://github.com/naitik-ml-ai/Applications-of-AI-for-Predictive-Maintenance) [![ai-cicd-failure-predictor](https://www.gitskins.com/api/section/pixel-card?username=naitik-ml-ai&i=3&r=ai-cicd-failure-predictor&mode=dark&v=2026-11-11)](https://github.com/naitik-ml-ai/ai-cicd-failure-predictor)
+
+![The last 26 weeks of contributions, the streak and the year](https://www.gitskins.com/api/section/studio-log?username=naitik-ml-ai&mode=dark&v=2026-11-11)
+
+## 📊 GitHub Stats & Trophies
 <p align="center">
-  <a href="https://github.com/naitik-ML-AI"><img src="https://img.shields.io/badge/GitHub-naitik--ML--AI-4ade80?style=for-the-badge&logo=github&logoColor=black"/></a>
-  <a href="https://linkedin.com/in/YOUR-HANDLE"><img src="https://img.shields.io/badge/LinkedIn-connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="mailto:YOUR-EMAIL"><img src="https://img.shields.io/badge/Email-contact-15302b?style=for-the-badge&logo=gmail&logoColor=4ade80"/></a>
+  <!-- <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=naitik-ml-ai"><img src="https://www.gitskins.com/api/section/stats?username=naitik-ml-ai&theme=github-dark&mode=dark" alt="naitik-ml-ai's GitHub Stats" width="49%" /></a> -->
+  <img src="https://streak-stats.demolab.com/?user=naitik-ml-ai&theme=nightowl&hide_border=true&cache_seconds=86400" alt="naitik-ml-ai's GitHub Streak"  />
 </p>
 
-## `> ABOUT`
-BCA (AI/ML) student at CMR University, Bengaluru. I build ML systems that ship: LLMs, RAG pipelines, predictive models and dashboards.
-
-<p>
-  <img src="https://img.shields.io/badge/Python-15302b?style=flat-square&logo=python&logoColor=4ade80"/>
-  <img src="https://img.shields.io/badge/SQL-15302b?style=flat-square&logo=postgresql&logoColor=4ade80"/>
-  <img src="https://img.shields.io/badge/TensorFlow-15302b?style=flat-square&logo=tensorflow&logoColor=4ade80"/>
-  <img src="https://img.shields.io/badge/XGBoost-15302b?style=flat-square&logoColor=4ade80"/>
-  <img src="https://img.shields.io/badge/Power_BI-15302b?style=flat-square&logo=powerbi&logoColor=4ade80"/>
-  <img src="https://img.shields.io/badge/Jupyter-15302b?style=flat-square&logo=jupyter&logoColor=4ade80"/>
-</p>
-
-## `> STATS`
+<!-- <p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=naitik-ml-ai&theme=github-dark&mode=dark" alt="Top Languages" />
+</p> -->
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=naitik-ML-AI&show_icons=true&hide_border=true&bg_color=15302b&title_color=4ade80&icon_color=4ade80&text_color=d6e4e0"/>
-  <img height="165" src="https://streak-stats.demolab.com/?user=naitik-ML-AI&hide_border=true&background=15302b&ring=4ade80&fire=4ade80&currStreakLabel=4ade80&sideLabels=d6e4e0&currStreakNum=ffffff&sideNums=ffffff&dates=7f9a95"/>
+  <img src="https://www.gitskins.com/api/section/stats?username=naitik-ml-ai&theme=github-dark&mode=dark" alt="Naitik sharma's GitHub Trophies" />
+</p>
+<p align="center">
+  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=naitik-ml-ai&theme=github-dark&mode=dark" alt="naitik-ml-ai's Activity Graph" />
 </p>
 
-## `> PROJECTS`
-| | Project | What it does |
-|:-:|---|---|
-| 🟦 | [**ci-cd-predictor**](https://github.com/naitik-ML-AI/ci-cd-predictor) | Predicts CI/CD pipeline outcomes |
-| 🟩 | **LanguAssist** | LLM language assistant (in progress) |
-| 🟧 | [**Applications-of-AI-for-Predictive-Maintenance**](https://github.com/naitik-ML-AI/Applications-of-AI-for-Predictive-Maintenance) | XGBoost, LSTM, Autoencoder on SMART data |
-| 🟪 | [**ai-cicd-failure-predictor**](https://github.com/naitik-ML-AI/ai-cicd-failure-predictor) | Catches CI/CD failures early |
+## 🛠️ Languages & Tools
 
-## `> ACTIVITY`
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=naitik-ML-AI&bg_color=15302b&color=4ade80&line=4ade80&point=ffffff&area=true&hide_border=true" width="100%"/>
+> ## Programming Languages
+<p align="center">  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> </p>
+
+> ## Frontend
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" /></p>
+
+> ## Backend
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" /></p>
+
+> ## Database
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" /></p>
+
+> ## DevOps & Cloud
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48" style="margin: 4px;" /></p>
+
+> ## Tools
+<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> </p>
+
+## 🔗 Connect with Me
+<p align="center"><a href="https://www.linkedin.com/in/your-handle" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=jyotirmaybiswas.workspace@gmail.com&amp;su=Connecting%20with%20Naitik%20sharma" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
+
+<div align="center">
+  <!---->
+</div>
+
+<p align="center"><sub>Naitik sharma</sub></p>
+
+<p align="center"><sub>Naitik sharma  · <a href="https://www.gitskins.com/readme-generator?template=community-data-science-5h56">Data Science</a> template by <a href="https://www.gitskins.com/creators/Jyotirmay-ai">@Jyotirmay-ai</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=naitik-ml-ai">GitSkins</a></sub></p>
