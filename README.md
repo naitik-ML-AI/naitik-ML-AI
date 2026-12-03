@@ -1,14 +1,9 @@
-![Naitik Sharma's pixel studio](https://www.gitskins.com/api/section/pixel-room?username=naitik-ml-ai&mode=dark&v=2026-11-11)
+<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Naitik sharma</h1>
 
-The window shows the weather in Bangalore right now. The monitor scrolls my latest commits; the shelf holds a book for each language I write.
+<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
-[GitHub](https://github.com/naitik-ml-ai)
-
-![About Naitik Sharma](https://www.gitskins.com/api/section/studio-about?username=naitik-ml-ai&mode=dark&v=2026-11-11) ![Commits, pull requests, stars and best streak](https://www.gitskins.com/api/section/pixel-hud?username=naitik-ml-ai&mode=dark&v=2026-11-11) ![Projects](https://www.gitskins.com/api/section/pixel-header?username=naitik-ml-ai&title=%3E+Projects&mode=dark&v=2026-11-11)
-
-[![ci-cd-predictor](https://www.gitskins.com/api/section/pixel-card?username=naitik-ml-ai&i=0&r=ci-cd-predictor&mode=dark&v=2026-11-11)](https://github.com/naitik-ml-ai/ci-cd-predictor) [![priv](https://www.gitskins.com/api/section/pixel-card?username=naitik-ml-ai&i=1&r=priv&mode=dark&v=2026-11-11)](https://github.com/naitik-ml-ai/priv) [![Applications-of-AI-for-Predictive-Maintenance](https://www.gitskins.com/api/section/pixel-card?username=naitik-ml-ai&i=2&r=Applications-of-AI-for-Predictive-Maintenance&mode=dark&v=2026-11-11)](https://github.com/naitik-ml-ai/Applications-of-AI-for-Predictive-Maintenance) [![ai-cicd-failure-predictor](https://www.gitskins.com/api/section/pixel-card?username=naitik-ml-ai&i=3&r=ai-cicd-failure-predictor&mode=dark&v=2026-11-11)](https://github.com/naitik-ml-ai/ai-cicd-failure-predictor)
-
-![The last 26 weeks of contributions, the streak and the year](https://www.gitskins.com/api/section/studio-log?username=naitik-ml-ai&mode=dark&v=2026-11-11)
+## 📌 About Me
+- 💡 <em><em>✏️ A sentence about you and what you do.</em></em>
 
 ## 📊 GitHub Stats & Trophies
 <p align="center">
