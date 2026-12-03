@@ -60,22 +60,32 @@
 
 ## 🚀 What I've Built:
 
-<p align="center">
-  <a href="https://github.com/naitik-ML-AI/ci-cd-predictor">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=naitik-ML-AI&repo=ci-cd-predictor&theme=github_dark&bg_color=0d1117&border_color=30363d&title_color=f0f6fc&text_color=8b949e&icon_color=3fb950" width="49%" alt="AI CI/CD Failure Predictor" />
-  </a>
-  <a href="https://github.com/naitik-ML-AI/Applications-of-AI-for-Predictive-Maintenance">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=naitik-ML-AI&repo=Applications-of-AI-for-Predictive-Maintenance&theme=github_dark&bg_color=0d1117&border_color=30363d&title_color=f0f6fc&text_color=8b949e&icon_color=3fb950" width="49%" alt="Predictive Maintenance" />
-  </a>
-</p>
-<p align="center">
-  <a href="https://github.com/naitik-ML-AI/Data-Analysis-using-RAG-Agent">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=naitik-ML-AI&repo=Data-Analysis-using-RAG-Agent&theme=github_dark&bg_color=0d1117&border_color=30363d&title_color=f0f6fc&text_color=8b949e&icon_color=3fb950" width="49%" alt="Data Analysis using RAG Agent" />
-  </a>
-  <a href="https://github.com/naitik-ML-AI/KubeMedic">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=naitik-ML-AI&repo=KubeMedic&theme=github_dark&bg_color=0d1117&border_color=30363d&title_color=f0f6fc&text_color=8b949e&icon_color=3fb950" width="49%" alt="KubeMedic" />
-  </a>
-</p>
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/naitik-ML-AI/ci-cd-predictor"><b>📓 ci-cd-predictor</b></a>
+      <p>AI CI/CD Failure Predictor — Pre-deployment ML risk gating for build pipelines using XGBoost and FastAPI.</p>
+      <sub>🔵 <b>Python</b> &nbsp;&nbsp; <code>XGBoost</code> · <code>FastAPI</code></sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/naitik-ML-AI/Applications-of-AI-for-Predictive-Maintenance"><b>📓 Applications-of-AI-for-Predictive-Maintenance</b></a>
+      <p>Hybrid gradient-boosted & recurrent architecture for machinery degradation and failure forecasting.</p>
+      <sub>🔵 <b>Python</b> &nbsp;&nbsp; <code>XGBoost</code> · <code>LSTM</code></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/naitik-ML-AI/Data-Analysis-using-RAG-Agent"><b>📓 Data-Analysis-using-RAG-Agent</b></a>
+      <p>Full-stack Retrieval-Augmented Generation (RAG) agent for intelligent conversational dataset analysis.</p>
+      <sub>🔷 <b>TypeScript</b> &nbsp;&nbsp; <code>Bun</code> · <code>Supabase</code></sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/naitik-ML-AI/KubeMedic"><b>📓 KubeMedic</b></a>
+      <p>Autonomous Kubernetes diagnostics & self-healing CLI to troubleshoot and recover crashing pods.</p>
+      <sub>🔵 <b>Python</b> &nbsp;&nbsp; <code>Kubernetes</code> · <code>SQLite</code></sub>
+    </td>
+  </tr>
+</table>
 
 <details>
 <summary>🛡️ <b>AI CI/CD Failure Predictor</b> — pre-deployment ML risk gating for build pipelines</summary>
@@ -101,8 +111,8 @@
 <summary>🤖 <b>Data Analysis using RAG Agent</b> — intelligent retrieval-augmented data analysis system</summary>
 <br>
 
-- **Architecture:** A full-stack RAG (Retrieval-Augmented Generation) agent that processes and analyzes dataset queries. Uses Supabase for secure vector/data storage and Bun for a fast backend and modern component orchestration.
-- **Stack:** `TypeScript` · `Bun` · `Supabase` · `LLMs / RAG Agent`
+- **Architecture:** Full-stack RAG agent that processes and analyzes dataset queries using `Supabase` for vector/data storage and `Bun` for fast execution.
+- **Stack:** `TypeScript` · `Bun` · `Supabase` · `RAG`
 - **Repository:** [github.com/naitik-ML-AI/Data-Analysis-using-RAG-Agent](https://github.com/naitik-ML-AI/Data-Analysis-using-RAG-Agent)
 
 </details>
@@ -116,7 +126,6 @@
 - **Repository:** [github.com/naitik-ML-AI/KubeMedic](https://github.com/naitik-ML-AI/KubeMedic)
 
 </details>
-
 
 **🛠️ Languages & Tools**
 
