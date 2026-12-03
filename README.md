@@ -95,49 +95,12 @@
 
 <br><br>
 
-# NAITIK SHARMA
 
-### AI · MACHINE LEARNING · CLOUD ENGINEERING
+<h2 align="center">🐍 Contribution Graph</h2>
 
-`GITHUB: naitik-ML-AI`
-
-<br>
-
-<img src="https://img.shields.io/badge/STATUS-BUILDING-00D9FF?style=flat-square" />
-<img src="https://img.shields.io/badge/FOCUS-AI%20%2F%20MLOps-8B5CF6?style=flat-square" />
-
-<br><br>
-
-| SPECIALIZATION | TECHNOLOGIES |
-|:---:|:---:|
-| AI / ML | Python · TensorFlow · Scikit-learn |
-| Cloud | AWS · OCI |
-| Development | Java · FastAPI · React |
-| Infrastructure | Docker · Kubernetes |
-
-<br>
-
-**ACTIVE OPERATIONS**
-
-`KubeMedic` · `CausalScale` · `AI CI/CD Predictor`
-
-<br>
-
-<a href="https://github.com/naitik-ML-AI">
-<img src="https://img.shields.io/badge/OPEN%20GITHUB%20PROFILE-161B22?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-<br><br>
-
-<sub>IDENTITY VERIFIED · ALWAYS BUILDING SOMETHING</sub>
-
-</td>
-</tr>
-</table>
-
-</div>
-
----
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" width="100%" />
+</p>
 
 ## 🚀 Featured Projects
 
