@@ -127,23 +127,15 @@
 
 </details>
 
-**🛠️ Languages & Tools**
+## 🛠️ Languages & Tools
 
-**Programming Languages**
+| Domain | Core Stack |
+| :--- | :--- |
+| **Languages** | <img src="https://skillicons.dev/icons?i=python,java,ts" height="24" align="absmiddle" /> &nbsp; `Python` · `Java` · `TypeScript` |
+| **AI & ML** | <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn" height="24" align="absmiddle" /> &nbsp; `PyTorch` · `TensorFlow` · `Scikit-Learn` · `XGBoost` · `RAG` |
+| **Backend & App** | <img src="https://skillicons.dev/icons?i=fastapi,react,bun,supabase" height="24" align="absmiddle" /> &nbsp; `FastAPI` · `React` · `Bun` · `Supabase` · `SQLite` |
+| **Cloud & Infra** | <img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,git" height="24" align="absmiddle" /> &nbsp; `Docker` · `Kubernetes` · `AWS` · `Git` |
 
-<img src="https://skillicons.dev/icons?i=python,java,ts" />
-
-**AI / Machine Learning**
-
-<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn" />
-
-**Development & Cloud**
-
-<img src="https://skillicons.dev/icons?i=react,fastapi,docker,kubernetes,aws,git" />
-
-</div>
-
----
 
 **🎓 Certifications**
 
