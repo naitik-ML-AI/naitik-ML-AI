@@ -135,13 +135,12 @@
 | **AI & ML** | <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn" height="24" align="absmiddle" /> &nbsp; `PyTorch` · `TensorFlow` · `Scikit-Learn` · `XGBoost` · `RAG` |
 | **Backend & App** | <img src="https://skillicons.dev/icons?i=fastapi,react,bun,supabase" height="24" align="absmiddle" /> &nbsp; `FastAPI` · `React` · `Bun` · `Supabase` · `SQLite` |
 | **Cloud & Infra** | <img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,git" height="24" align="absmiddle" /> &nbsp; `Docker` · `Kubernetes` · `AWS` · `Git` |
-
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=github_dark&quote=Give%20up%20on%20your%20dreams%20and%20die.&author=Levi%20Ackerman" alt="Quote" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=default&quote=With%20great%20power%20comes%20great%20responsibility.%20Help%20others%2C%20stay%20humble%2C%20and%20always%20be%20good.&author=Spider-Man" alt="Quote" />
 </p>
 
 <p align="center">
-  <i><b>Thanks for visiting — let's build resilient AI & DevOps systems, together.</b></i>
+  <i><b>Thanks for visiting — let's build the future of AI, together.</b></i>
 </p>
 
 <p align="center">
