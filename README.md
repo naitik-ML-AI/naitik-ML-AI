@@ -58,27 +58,65 @@
 
 </details>
 
-### 🚀 Featured Projects
+## 🚀 What I've Built:
 
 <p align="center">
-  <a href="https://github.com/naitik-ML-AI/ci-cd-predictor"><img src="https://img.shields.io/badge/AI_CI/CD_Predictor-Python_%7C_XGBoost_%7C_FastAPI-0A66C2?style=for-the-badge&logo=githubactions&logoColor=white" alt="AI CI/CD Failure Predictor" /></a>&nbsp;
-  <a href="https://github.com/naitik-ML-AI/Applications-of-AI-for-Predictive-Maintenance"><img src="https://img.shields.io/badge/Predictive_Maintenance-XGBoost_%7C_LSTM-10B981?style=for-the-badge&logo=pytorch&logoColor=white" alt="Predictive Maintenance" /></a>&nbsp;
-  <a href="https://github.com/naitik-ML-AI"><img src="https://img.shields.io/badge/CausalScale-Python_%7C_Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="CausalScale" /></a>&nbsp;
-  <a href="https://github.com/naitik-ML-AI"><img src="https://img.shields.io/badge/KubeMedic-Python_%7C_SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="KubeMedic" /></a>
+  <a href="https://github.com/naitik-ML-AI/ci-cd-predictor">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=naitik-ML-AI&repo=ci-cd-predictor&theme=github_dark&bg_color=0d1117&border_color=30363d&title_color=f0f6fc&text_color=8b949e&icon_color=3fb950" width="49%" alt="AI CI/CD Failure Predictor" />
+  </a>
+  <a href="https://github.com/naitik-ML-AI/Applications-of-AI-for-Predictive-Maintenance">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=naitik-ML-AI&repo=Applications-of-AI-for-Predictive-Maintenance&theme=github_dark&bg_color=0d1117&border_color=30363d&title_color=f0f6fc&text_color=8b949e&icon_color=3fb950" width="49%" alt="Predictive Maintenance" />
+  </a>
+</p>
+<p align="center">
+  <a href="https://github.com/naitik-ML-AI/Data-Analysis-using-RAG-Agent">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=naitik-ML-AI&repo=Data-Analysis-using-RAG-Agent&theme=github_dark&bg_color=0d1117&border_color=30363d&title_color=f0f6fc&text_color=8b949e&icon_color=3fb950" width="49%" alt="Data Analysis using RAG Agent" />
+  </a>
+  <a href="https://github.com/naitik-ML-AI/KubeMedic">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=naitik-ML-AI&repo=KubeMedic&theme=github_dark&bg_color=0d1117&border_color=30363d&title_color=f0f6fc&text_color=8b949e&icon_color=3fb950" width="49%" alt="KubeMedic" />
+  </a>
 </p>
 
-<details open>
-<summary><b>🔍 View Project Architecture & Repositories</b></summary>
+<details>
+<summary>🛡️ <b>AI CI/CD Failure Predictor</b> — pre-deployment ML risk gating for build pipelines</summary>
 <br>
 
-- **[AI CI/CD Failure Predictor](https://github.com/naitik-ML-AI/ci-cd-predictor)** — ML system for predicting CI/CD build failures before deployment with risk-based gating & diagnostic insights (`Python`, `XGBoost`, `FastAPI`, `TypeScript`)
-- **[Predictive Maintenance](https://github.com/naitik-ML-AI/Applications-of-AI-for-Predictive-Maintenance)** — Deep learning & gradient-boosted time-series pipeline for equipment failure prediction (`Python`, `XGBoost`, `LSTM`)
-- **[CausalScale](https://github.com/naitik-ML-AI)** — Causal inference-driven Kubernetes autoscaling engine (`Python`, `Kubernetes`)
-- **[KubeMedic](https://github.com/naitik-ML-AI)** — Automated Kubernetes self-healing diagnostic and recovery CLI (`Python`, `SQLite`)
+- **Architecture:** Extracts commit & build log signals into an `XGBoost` classifier served via `FastAPI` to block high-risk deployments before they waste compute.
+- **Stack:** `Python` · `XGBoost` · `FastAPI` · `TypeScript`
+- **Repository:** [github.com/naitik-ML-AI/ci-cd-predictor](https://github.com/naitik-ML-AI/ci-cd-predictor)
 
 </details>
 
-<div align="center">
+<details>
+<summary>⚙️ <b>Predictive Maintenance</b> — hybrid gradient-boosted & deep learning failure forecasting</summary>
+<br>
+
+- **Architecture:** Combines temporal `LSTM` sequence modeling with `XGBoost` tabular feature extraction to estimate Remaining Useful Life (RUL) from sensor telemetry.
+- **Stack:** `Python` · `XGBoost` · `LSTM` · `Jupyter`
+- **Repository:** [github.com/naitik-ML-AI/Applications-of-AI-for-Predictive-Maintenance](https://github.com/naitik-ML-AI/Applications-of-AI-for-Predictive-Maintenance)
+
+</details>
+
+<details>
+<summary>🤖 <b>Data Analysis using RAG Agent</b> — intelligent retrieval-augmented data analysis system</summary>
+<br>
+
+- **Architecture:** A full-stack RAG (Retrieval-Augmented Generation) agent that processes and analyzes dataset queries. Uses Supabase for secure vector/data storage and Bun for a fast backend and modern component orchestration.
+- **Stack:** `TypeScript` · `Bun` · `Supabase` · `LLMs / RAG Agent`
+- **Repository:** [github.com/naitik-ML-AI/Data-Analysis-using-RAG-Agent](https://github.com/naitik-ML-AI/Data-Analysis-using-RAG-Agent)
+
+</details>
+
+<details>
+<summary>🩺 <b>KubeMedic</b> — autonomous Kubernetes diagnostics & self-healing CLI</summary>
+<br>
+
+- **Architecture:** Monitors failing pods (`CrashLoopBackOff`, `OOMKilled`), logs incident fingerprints in local `SQLite`, and executes automated remediation playbooks.
+- **Stack:** `Python` · `Kubernetes` · `SQLite`
+- **Repository:** [github.com/naitik-ML-AI/KubeMedic](https://github.com/naitik-ML-AI/KubeMedic)
+
+</details>
+
 
 **🛠️ Languages & Tools**
 
