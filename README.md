@@ -58,18 +58,25 @@
 
 </details>
 
+### 🚀 Featured Projects
 
+<p align="center">
+  <a href="https://github.com/naitik-ML-AI/ci-cd-predictor"><img src="https://img.shields.io/badge/AI_CI/CD_Predictor-Python_%7C_XGBoost_%7C_FastAPI-0A66C2?style=for-the-badge&logo=githubactions&logoColor=white" alt="AI CI/CD Failure Predictor" /></a>&nbsp;
+  <a href="https://github.com/naitik-ML-AI/Applications-of-AI-for-Predictive-Maintenance"><img src="https://img.shields.io/badge/Predictive_Maintenance-XGBoost_%7C_LSTM-10B981?style=for-the-badge&logo=pytorch&logoColor=white" alt="Predictive Maintenance" /></a>&nbsp;
+  <a href="https://github.com/naitik-ML-AI"><img src="https://img.shields.io/badge/CausalScale-Python_%7C_Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="CausalScale" /></a>&nbsp;
+  <a href="https://github.com/naitik-ML-AI"><img src="https://img.shields.io/badge/KubeMedic-Python_%7C_SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="KubeMedic" /></a>
+</p>
 
-**🚀 Featured Projects**
+<details open>
+<summary><b>🔍 View Project Architecture & Repositories</b></summary>
+<br>
 
-| Project | Description | Tech |
-|:---|:---|:---|
-| AI CI/CD Failure Predictor | Predicting pipeline failures | Python, XGBoost, FastAPI |
-| Predictive Maintenance | ML-based failure prediction | XGBoost, LSTM |
-| CausalScale | Causal Kubernetes autoscaling | Python, Kubernetes |
-| KubeMedic | Kubernetes self-healing CLI | Python, SQLite |
+- **[AI CI/CD Failure Predictor](https://github.com/naitik-ML-AI/ci-cd-predictor)** — ML system for predicting CI/CD build failures before deployment with risk-based gating & diagnostic insights (`Python`, `XGBoost`, `FastAPI`, `TypeScript`)
+- **[Predictive Maintenance](https://github.com/naitik-ML-AI/Applications-of-AI-for-Predictive-Maintenance)** — Deep learning & gradient-boosted time-series pipeline for equipment failure prediction (`Python`, `XGBoost`, `LSTM`)
+- **[CausalScale](https://github.com/naitik-ML-AI)** — Causal inference-driven Kubernetes autoscaling engine (`Python`, `Kubernetes`)
+- **[KubeMedic](https://github.com/naitik-ML-AI)** — Automated Kubernetes self-healing diagnostic and recovery CLI (`Python`, `SQLite`)
 
----
+</details>
 
 <div align="center">
 
