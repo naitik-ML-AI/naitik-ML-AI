@@ -136,17 +136,14 @@
 | **Backend & App** | <img src="https://skillicons.dev/icons?i=fastapi,react,bun,supabase" height="24" align="absmiddle" /> &nbsp; `FastAPI` · `React` · `Bun` · `Supabase` · `SQLite` |
 | **Cloud & Infra** | <img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,git" height="24" align="absmiddle" /> &nbsp; `Docker` · `Kubernetes` · `AWS` · `Git` |
 
+<p align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=github_dark&quote=Give%20up%20on%20your%20dreams%20and%20die.&author=Levi%20Ackerman" alt="Quote" />
+</p>
 
-**🎓 Certifications**
+<p align="center">
+  <i><b>Thanks for visiting — let's build resilient AI & DevOps systems, together.</b></i>
+</p>
 
-- AWS Certified Solutions Architect – Associate
-- Oracle Cloud Infrastructure Generative AI Professional
-- OpenAI Generative AI Mastery Workshop
-
----
-
-<div align="center">
-
-*Thanks for visiting my profile ⭐*
-
-</div>
+<p align="center">
+  ⭐ If you find my work useful, consider <a href="https://github.com/naitik-ML-AI">following</a> or starring a repo.
+</p>
