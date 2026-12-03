@@ -96,12 +96,6 @@
 <br><br>
 
 
-<h2 align="center">🐍 Contribution Graph</h2>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" width="100%" />
-</p>
-
 ## 🚀 Featured Projects
 
 | Project | Description | Tech |
@@ -142,9 +136,5 @@
 - OpenAI Generative AI Mastery Workshop
 
 ---
-
-<p align="center">
-<b>while (curious) { learn(); build(); contribute(); }</b>
-<br/><br/>
 <i>Thanks for visiting my profile ⭐</i>
 </p>
